@@ -11,8 +11,8 @@ jobs:
     if: >-
       github.event.issue.pull_request &&
       github.event.comment.user.type != 'Bot' &&
-      (startsWith(github.event.comment.body, 'I have read the Contributor Assignment Agreement and I hereby accept the terms') ||
-      startsWith(github.event.comment.body, '> I have read the Contributor Assignment Agreement and I hereby accept the terms'))
+      (startsWith(github.event.comment.body, 'I have read the Contributor License Agreement and I hereby accept the terms') ||
+      startsWith(github.event.comment.body, '> I have read the Contributor License Agreement and I hereby accept the terms'))
     runs-on: ubuntu-latest
     permissions:
       contents: write
